@@ -1,0 +1,44 @@
+.popup {
+  background: var(--bg-2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 36px;
+  width: 100%; max-width: 640px;
+  max-height: 90vh; overflow-y: auto;
+  box-shadow: var(--shadow), var(--shadow-glow);
+  animation: fadeInUp 0.35s ease forwards;
+  position: relative;
+}
+.popup-header {
+  display: flex; justify-content: space-between; align-items: flex-start;
+  margin-bottom: 28px;
+}
+.popup-badge { margin-bottom: 8px; }
+.popup-title {
+  font-size: 1.6rem; font-weight: 800;
+  background: linear-gradient(135deg, var(--text), var(--primary-light));
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+}
+.popup-subtitle { color: var(--text-muted); margin-top: 4px; font-size: 0.92rem; }
+.popup-close {
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-sm);
+  color: var(--text-muted); width: 34px; height: 34px; font-size: 0.85rem;
+  cursor: pointer; display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0; transition: all var(--transition);
+}
+.popup-close:hover { background: rgba(239,68,68,0.2); color: #fca5a5; border-color: rgba(239,68,68,0.3); }
+.popup-form { display: flex; flex-direction: column; gap: 18px; }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.input-error { border-color: rgba(239,68,68,0.6) !important; }
+.field-error { color: #fca5a5; font-size: 0.78rem; margin-top: 2px; }
+.popup-actions { display: flex; gap: 12px; justify-content: flex-end; margin-top: 8px; }
+.popup-success { text-align: center; padding: 32px 0; }
+.success-icon { font-size: 3.5rem; margin-bottom: 16px; }
+.popup-success h2 { font-size: 1.8rem; margin-bottom: 12px; color: var(--primary-light); }
+.popup-success p  { color: var(--text-muted); font-size: 1rem; }
+@media (max-width: 600px) {
+  .popup { padding: 24px 18px; }
+  .form-row { grid-template-columns: 1fr; }
+  .popup-actions { flex-direction: column; }
+  .popup-actions .btn { width: 100%; justify-content: center; }
+}

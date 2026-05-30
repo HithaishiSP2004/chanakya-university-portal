@@ -1,0 +1,63 @@
+# ── Python / Django ──────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Django
+db.sqlite3
+*.sqlite3
+local_settings.py
+media/
+staticfiles/
+static_root/
+
+# ── Node / React ─────────────────────────────
+node_modules/
+chanakya-react/dist/
+chanakya-react/.vite/
+chanakya-react/coverage/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ── Sensitive / Secrets ──────────────────────
+.env
+.env.*
+*.env
+secrets.py
+
+# ── Editor / OS ──────────────────────────────
+.vscode/
+.idea/
+*.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# ── Documents & images (not for repo) ────────
+*.docx
+*.xlsx
+*.pdf
+chanakya university.jpg
+read.md
+how to run.txt
+
+# ── Misc ─────────────────────────────────────
+*.log
+*.tmp
+*.bak
+
+# ── Old/unused folders ────────────────────────
+chanakya/
